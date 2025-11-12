@@ -1,0 +1,10 @@
+.imagenes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+img{
+    width: 250px;
+    height: 250px;
+}
